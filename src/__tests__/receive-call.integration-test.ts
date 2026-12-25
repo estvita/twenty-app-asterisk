@@ -370,6 +370,7 @@ it('lets only members call and reports an agent that does not answer', async () 
     expect((await ask(path)).status).toBeGreaterThanOrEqual(400);
   }
   expect((await ask('/asterisk/check', apiKey)).answer).toEqual({ problem: 'UNREACHABLE' });
-  // An API key is not a member and has no phone.
+  // The key of the test may belong to the member whose extension is set above.
+  await saveSetting(EXTENSIONS_KEY, '{}');
   expect((await ask('/asterisk/dial', apiKey)).answer).toEqual({ problem: 'NO_EXTENSION' });
 });
