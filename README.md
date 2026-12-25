@@ -51,24 +51,28 @@ Click-to-call is optional: Twenty must be able to reach one port of the agent, s
 
 ## Self-hosted Twenty
 
-A self-hosted server installs the app from the marketplace page of its own settings. No marketplace listing, GitHub
-account or claim is needed.
+A self-hosted server installs the app from npm by itself. No marketplace listing, GitHub account or claim is needed.
 
 **Before you start**
 
 - The server has outgoing access to the npm registry (registry.npmjs.org).
 - Logic functions are switched on. Twenty switches them off by default in production: set LOGIC_FUNCTION_TYPE to LOCAL
-  or LAMBDA in the environment or in Settings → Admin Panel → Config Variables. LOCAL runs the code of apps on the
-  server itself, so use it only with apps you trust.
+  or LAMBDA in the environment or in Settings → Admin Panel → Config. LOCAL runs the code of apps on the server itself,
+  so use it only with apps you trust.
+- The server reaches its own address, the one in SERVER_URL, also from inside its container: apps use the Twenty API at
+  that address. If it does not, the agent logs "fetch failed".
 - The agent reaches the address of your Twenty. A proxy in front of Twenty must let large recordings through.
 
 **Install**
 
-1. A server admin opens Settings → **Admin Panel** → **Apps** and clicks **Synchronize catalog**. Without the click the
-   server loads new apps every hour.
-2. Open Settings → **Apps** → **Marketplace** and search for **Asterisk**. The app has not been reviewed by Twenty yet,
-   so click **Show all applications**, or turn on **Show unlisted apps** in the filter.
-3. Open **Asterisk** by Separator, click **Install** and continue with [Setup](#setup).
+1. A server admin opens Settings → **Admin Panel** → **Apps** and clicks **Synchronize catalog**. The list is ready in a
+   few minutes; without the click the server loads new apps every hour.
+2. In **All App Registrations** search for **Asterisk** and open it.
+3. Click **Install**, then **Authorize**. Twenty warns that it has not reviewed the app yet.
+4. Continue with [Setup](#setup).
+
+On a server with several workspaces, each one can install the app: Settings → Apps → Marketplace, turn on **Show unlisted
+apps** in the filter and search for **Asterisk**.
 
 ## Pricing
 

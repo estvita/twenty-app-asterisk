@@ -2,6 +2,10 @@
 
 The app and the agent have the same version.
 
+## 0.1.1
+
+- README: the shorter way to install the app on a self-hosted Twenty, and what the server needs.
+
 ## 0.1.0
 
 First release.
