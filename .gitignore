@@ -1,0 +1,13 @@
+node_modules/
+dist/
+generated/
+.twenty/
+.yarn/*
+!.yarn/patches
+.env*
+*.tsbuildinfo
+*.d.ts
+!/src/css.d.ts
+/agent/twenty-agent
+/agent/config.ini
+/agent/dist/

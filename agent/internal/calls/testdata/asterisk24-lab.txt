@@ -1,0 +1,1903 @@
+Event: Newchannel
+Channel: PJSIP/100-0000002f
+Context: from-internal
+Exten: s
+CallerIDNum: 100
+Uniqueid: 1798200114.59
+Linkedid: 1798200114.59
+
+Event: DialBegin
+DestChannel: PJSIP/100-0000002f
+DestUniqueid: 1798200114.59
+DestCallerIDNum: 87010000101
+
+Event: Newchannel
+Channel: Local/100@from-internal-00000006;1
+Context: from-internal
+Exten: 100
+CallerIDNum: <unknown>
+Uniqueid: 1798200114.60
+Linkedid: 1798200114.60
+
+Event: Newchannel
+Channel: Local/100@from-internal-00000006;2
+Context: from-internal
+Exten: 100
+CallerIDNum: <unknown>
+Uniqueid: 1798200114.61
+Linkedid: 1798200114.60
+
+Event: Newchannel
+Channel: Local/100@from-internal-00000007;1
+Context: from-internal
+Exten: 100
+CallerIDNum: <unknown>
+Uniqueid: 1798200114.62
+Linkedid: 1798200114.62
+
+Event: DialBegin
+DestChannel: Local/100@from-internal-00000006;1
+DestUniqueid: 1798200114.60
+DestCallerIDNum: 87010000102
+
+Event: Newchannel
+Channel: Local/100@from-internal-00000007;2
+Context: from-internal
+Exten: 100
+CallerIDNum: <unknown>
+Uniqueid: 1798200114.63
+Linkedid: 1798200114.62
+
+Event: DialBegin
+DestChannel: Local/100@from-internal-00000007;1
+DestUniqueid: 1798200114.62
+DestCallerIDNum: 87010000103
+
+Event: Newchannel
+Channel: PJSIP/100-00000030
+Context: from-internal
+Exten: s
+CallerIDNum: 100
+Uniqueid: 1798200114.64
+Linkedid: 1798200114.62
+
+Event: Newchannel
+Channel: PJSIP/100-00000031
+Context: from-internal
+Exten: s
+CallerIDNum: 100
+Uniqueid: 1798200114.65
+Linkedid: 1798200114.60
+
+Event: DialEnd
+DestChannel: PJSIP/100-0000002f
+DestUniqueid: 1798200114.59
+DestCallerIDNum: 87010000101
+DialStatus: ANSWER
+
+Event: VarSet
+Channel: PJSIP/100-0000002f
+Context: from-internal
+Exten: 87010000101
+CallerIDNum: 87010000101
+Uniqueid: 1798200114.59
+Linkedid: 1798200114.59
+Variable: MIXMONITOR_FILENAME
+Value: /tmp/rec-1798200114.59.wav
+
+Event: Newchannel
+Channel: PJSIP/trunk-00000032
+Context: from-pstn
+Exten: s
+CallerIDNum: <unknown>
+Uniqueid: 1798200114.66
+Linkedid: 1798200114.59
+
+Event: DialBegin
+Channel: PJSIP/100-0000002f
+Context: from-internal
+Exten: 87010000101
+CallerIDNum: 87010000101
+Uniqueid: 1798200114.59
+Linkedid: 1798200114.59
+DestChannel: PJSIP/trunk-00000032
+DestUniqueid: 1798200114.66
+DestCallerIDNum: 87010000101
+
+Event: DialBegin
+Channel: Local/100@from-internal-00000007;2
+Context: from-internal
+Exten: 100
+CallerIDNum: 87010000103
+Uniqueid: 1798200114.63
+Linkedid: 1798200114.62
+DestChannel: PJSIP/100-00000030
+DestUniqueid: 1798200114.64
+DestCallerIDNum: 100
+
+Event: DialBegin
+Channel: Local/100@from-internal-00000006;2
+Context: from-internal
+Exten: 100
+CallerIDNum: 87010000102
+Uniqueid: 1798200114.61
+Linkedid: 1798200114.60
+DestChannel: PJSIP/100-00000031
+DestUniqueid: 1798200114.65
+DestCallerIDNum: 100
+
+Event: DialEnd
+Channel: Local/100@from-internal-00000006;2
+Context: from-internal
+Exten: 100
+CallerIDNum: 87010000102
+Uniqueid: 1798200114.61
+Linkedid: 1798200114.60
+DestChannel: PJSIP/100-00000031
+DestUniqueid: 1798200114.65
+DestCallerIDNum: 100
+DialStatus: ANSWER
+
+Event: DialEnd
+DestChannel: Local/100@from-internal-00000006;1
+DestUniqueid: 1798200114.60
+DestCallerIDNum: 100
+DialStatus: ANSWER
+
+Event: VarSet
+Channel: Local/100@from-internal-00000006;1
+Context: from-internal
+Exten: 87010000102
+CallerIDNum: 100
+Uniqueid: 1798200114.60
+Linkedid: 1798200114.60
+Variable: MIXMONITOR_FILENAME
+Value: /tmp/rec-1798200114.60.wav
+
+Event: DialEnd
+Channel: PJSIP/100-0000002f
+Context: from-internal
+Exten: 87010000101
+CallerIDNum: 87010000101
+Uniqueid: 1798200114.59
+Linkedid: 1798200114.59
+DestChannel: PJSIP/trunk-00000032
+DestUniqueid: 1798200114.66
+DestCallerIDNum: 87010000101
+DialStatus: ANSWER
+
+Event: Newchannel
+Channel: PJSIP/trunk-00000033
+Context: from-pstn
+Exten: s
+CallerIDNum: <unknown>
+Uniqueid: 1798200114.67
+Linkedid: 1798200114.60
+
+Event: DialEnd
+Channel: Local/100@from-internal-00000007;2
+Context: from-internal
+Exten: 100
+CallerIDNum: 87010000103
+Uniqueid: 1798200114.63
+Linkedid: 1798200114.62
+DestChannel: PJSIP/100-00000030
+DestUniqueid: 1798200114.64
+DestCallerIDNum: 100
+DialStatus: ANSWER
+
+Event: DialEnd
+DestChannel: Local/100@from-internal-00000007;1
+DestUniqueid: 1798200114.62
+DestCallerIDNum: 100
+DialStatus: ANSWER
+
+Event: VarSet
+Channel: Local/100@from-internal-00000007;1
+Context: from-internal
+Exten: 87010000103
+CallerIDNum: 100
+Uniqueid: 1798200114.62
+Linkedid: 1798200114.62
+Variable: MIXMONITOR_FILENAME
+Value: /tmp/rec-1798200114.62.wav
+
+Event: DialBegin
+Channel: Local/100@from-internal-00000006;1
+Context: from-internal
+Exten: 87010000102
+CallerIDNum: 100
+Uniqueid: 1798200114.60
+Linkedid: 1798200114.60
+DestChannel: PJSIP/trunk-00000033
+DestUniqueid: 1798200114.67
+DestCallerIDNum: 87010000102
+
+Event: Newchannel
+Channel: PJSIP/trunk-00000034
+Context: from-pstn
+Exten: s
+CallerIDNum: <unknown>
+Uniqueid: 1798200114.68
+Linkedid: 1798200114.62
+
+Event: DialBegin
+Channel: Local/100@from-internal-00000007;1
+Context: from-internal
+Exten: 87010000103
+CallerIDNum: 100
+Uniqueid: 1798200114.62
+Linkedid: 1798200114.62
+DestChannel: PJSIP/trunk-00000034
+DestUniqueid: 1798200114.68
+DestCallerIDNum: 87010000103
+
+Event: DialEnd
+Channel: Local/100@from-internal-00000006;1
+Context: from-internal
+Exten: 87010000102
+CallerIDNum: 100
+Uniqueid: 1798200114.60
+Linkedid: 1798200114.60
+DestChannel: PJSIP/trunk-00000033
+DestUniqueid: 1798200114.67
+DestCallerIDNum: 87010000102
+DialStatus: ANSWER
+
+Event: DialEnd
+Channel: Local/100@from-internal-00000007;1
+Context: from-internal
+Exten: 87010000103
+CallerIDNum: 100
+Uniqueid: 1798200114.62
+Linkedid: 1798200114.62
+DestChannel: PJSIP/trunk-00000034
+DestUniqueid: 1798200114.68
+DestCallerIDNum: 87010000103
+DialStatus: ANSWER
+
+Event: Newchannel
+Channel: PJSIP/trunk-00000035
+Context: from-pstn
+Exten: 1002
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.69
+Linkedid: 1798200114.69
+
+Event: Newchannel
+Channel: PJSIP/102-00000036
+Context: from-internal
+Exten: s
+CallerIDNum: 102
+Uniqueid: 1798200114.70
+Linkedid: 1798200114.69
+
+Event: DialBegin
+Channel: PJSIP/trunk-00000035
+Context: from-pstn
+Exten: 1002
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.69
+Linkedid: 1798200114.69
+DestChannel: PJSIP/102-00000036
+DestUniqueid: 1798200114.70
+DestCallerIDNum: 102
+
+Event: DialEnd
+Channel: PJSIP/trunk-00000035
+Context: from-pstn
+Exten: 1002
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.69
+Linkedid: 1798200114.69
+DestChannel: PJSIP/102-00000036
+DestUniqueid: 1798200114.70
+DestCallerIDNum: 102
+DialStatus: BUSY
+
+Event: Hangup
+Channel: PJSIP/102-00000036
+Context: from-internal
+Exten: 1002
+CallerIDNum: 102
+Uniqueid: 1798200114.70
+Linkedid: 1798200114.69
+
+Event: Hangup
+Channel: PJSIP/trunk-00000035
+Context: from-pstn
+Exten: 1002
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.69
+Linkedid: 1798200114.69
+
+Event: Newchannel
+Channel: PJSIP/trunk-00000037
+Context: from-pstn
+Exten: 1003
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.71
+Linkedid: 1798200114.71
+
+Event: Newchannel
+Channel: PJSIP/103-00000038
+Context: from-internal
+Exten: s
+CallerIDNum: 103
+Uniqueid: 1798200114.72
+Linkedid: 1798200114.71
+
+Event: Newchannel
+Channel: PJSIP/101-00000039
+Context: from-internal
+Exten: s
+CallerIDNum: 101
+Uniqueid: 1798200114.73
+Linkedid: 1798200114.71
+
+Event: Newchannel
+Channel: PJSIP/102-0000003a
+Context: from-internal
+Exten: s
+CallerIDNum: 102
+Uniqueid: 1798200114.74
+Linkedid: 1798200114.71
+
+Event: DialBegin
+Channel: PJSIP/trunk-00000037
+Context: from-pstn
+Exten: 1003
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.71
+Linkedid: 1798200114.71
+DestChannel: PJSIP/103-00000038
+DestUniqueid: 1798200114.72
+DestCallerIDNum: 103
+
+Event: DialBegin
+Channel: PJSIP/trunk-00000037
+Context: from-pstn
+Exten: 1003
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.71
+Linkedid: 1798200114.71
+DestChannel: PJSIP/101-00000039
+DestUniqueid: 1798200114.73
+DestCallerIDNum: 101
+
+Event: DialBegin
+Channel: PJSIP/trunk-00000037
+Context: from-pstn
+Exten: 1003
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.71
+Linkedid: 1798200114.71
+DestChannel: PJSIP/102-0000003a
+DestUniqueid: 1798200114.74
+DestCallerIDNum: 102
+
+Event: Newchannel
+Channel: PJSIP/100-0000003b
+Context: from-internal
+Exten: 87010000002
+CallerIDNum: 100
+Uniqueid: 1798200114.75
+Linkedid: 1798200114.75
+
+Event: VarSet
+Channel: PJSIP/100-0000003b
+Context: from-internal
+Exten: 87010000002
+CallerIDNum: 100
+Uniqueid: 1798200114.75
+Linkedid: 1798200114.75
+Variable: MIXMONITOR_FILENAME
+Value: /tmp/rec-1798200114.75.wav
+
+Event: Newchannel
+Channel: PJSIP/trunk-0000003c
+Context: from-pstn
+Exten: s
+CallerIDNum: <unknown>
+Uniqueid: 1798200114.76
+Linkedid: 1798200114.75
+
+Event: DialBegin
+Channel: PJSIP/100-0000003b
+Context: from-internal
+Exten: 87010000002
+CallerIDNum: 100
+Uniqueid: 1798200114.75
+Linkedid: 1798200114.75
+DestChannel: PJSIP/trunk-0000003c
+DestUniqueid: 1798200114.76
+DestCallerIDNum: 87010000002
+
+Event: DialEnd
+Channel: PJSIP/trunk-00000037
+Context: from-pstn
+Exten: 1003
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.71
+Linkedid: 1798200114.71
+DestChannel: PJSIP/102-0000003a
+DestUniqueid: 1798200114.74
+DestCallerIDNum: 102
+DialStatus: BUSY
+
+Event: Hangup
+Channel: PJSIP/102-0000003a
+Context: from-internal
+Exten: 1003
+CallerIDNum: 102
+Uniqueid: 1798200114.74
+Linkedid: 1798200114.71
+
+Event: Newchannel
+Channel: PJSIP/trunk-0000003d
+Context: from-pstn
+Exten: 1009
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.77
+Linkedid: 1798200114.77
+
+Event: DialEnd
+Channel: PJSIP/100-0000003b
+Context: from-internal
+Exten: 87010000002
+CallerIDNum: 100
+Uniqueid: 1798200114.75
+Linkedid: 1798200114.75
+DestChannel: PJSIP/trunk-0000003c
+DestUniqueid: 1798200114.76
+DestCallerIDNum: 87010000002
+DialStatus: BUSY
+
+Event: Hangup
+Channel: PJSIP/trunk-0000003c
+Context: from-pstn
+Exten: 87010000002
+CallerIDNum: 87010000002
+Uniqueid: 1798200114.76
+Linkedid: 1798200114.75
+
+Event: VarSet
+Channel: PJSIP/trunk-0000003d
+Context: from-pstn
+Exten: 1009
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.77
+Linkedid: 1798200114.77
+Variable: MIXMONITOR_FILENAME
+Value: /tmp/rec-1798200114.77.wav
+
+Event: Hangup
+Channel: PJSIP/100-0000003b
+Context: from-internal
+Exten: 87010000002
+CallerIDNum: 100
+Uniqueid: 1798200114.75
+Linkedid: 1798200114.75
+
+Event: Newchannel
+Channel: PJSIP/100-0000003e
+Context: from-internal
+Exten: s
+CallerIDNum: 100
+Uniqueid: 1798200114.78
+Linkedid: 1798200114.77
+
+Event: DialBegin
+Channel: PJSIP/trunk-0000003d
+Context: from-pstn
+Exten: 1009
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.77
+Linkedid: 1798200114.77
+DestChannel: PJSIP/100-0000003e
+DestUniqueid: 1798200114.78
+DestCallerIDNum: 100
+
+Event: DialEnd
+Channel: PJSIP/trunk-0000003d
+Context: from-pstn
+Exten: 1009
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.77
+Linkedid: 1798200114.77
+DestChannel: PJSIP/100-0000003e
+DestUniqueid: 1798200114.78
+DestCallerIDNum: 100
+DialStatus: ANSWER
+
+Event: Newchannel
+Channel: PJSIP/trunk-0000003f
+Context: from-pstn
+Exten: 1001
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.79
+Linkedid: 1798200114.79
+
+Event: VarSet
+Channel: PJSIP/trunk-0000003f
+Context: from-pstn
+Exten: 1001
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.79
+Linkedid: 1798200114.79
+Variable: MIXMONITOR_FILENAME
+Value: /tmp/rec-1798200114.79.wav
+
+Event: Newchannel
+Channel: PJSIP/101-00000040
+Context: from-internal
+Exten: s
+CallerIDNum: 101
+Uniqueid: 1798200114.80
+Linkedid: 1798200114.79
+
+Event: DialBegin
+Channel: PJSIP/trunk-0000003f
+Context: from-pstn
+Exten: 1001
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.79
+Linkedid: 1798200114.79
+DestChannel: PJSIP/101-00000040
+DestUniqueid: 1798200114.80
+DestCallerIDNum: 101
+
+Event: Newchannel
+Channel: PJSIP/100-00000041
+Context: from-internal
+Exten: 600
+CallerIDNum: 100
+Uniqueid: 1798200114.81
+Linkedid: 1798200114.81
+
+Event: Newchannel
+Channel: Local/101@from-queue-00000008;1
+Context: from-queue
+Exten: 101
+CallerIDNum: <unknown>
+Uniqueid: 1798200114.82
+Linkedid: 1798200114.81
+
+Event: Newchannel
+Channel: Local/101@from-queue-00000008;2
+Context: from-queue
+Exten: 101
+CallerIDNum: <unknown>
+Uniqueid: 1798200114.83
+Linkedid: 1798200114.81
+
+Event: DialBegin
+Channel: PJSIP/100-00000041
+Context: from-internal
+Exten: 600
+CallerIDNum: 100
+Uniqueid: 1798200114.81
+Linkedid: 1798200114.81
+DestChannel: Local/101@from-queue-00000008;1
+DestUniqueid: 1798200114.82
+DestCallerIDNum: 600
+
+Event: Newchannel
+Channel: Local/103@from-queue-00000009;1
+Context: from-queue
+Exten: 103
+CallerIDNum: <unknown>
+Uniqueid: 1798200114.84
+Linkedid: 1798200114.81
+
+Event: Newchannel
+Channel: Local/103@from-queue-00000009;2
+Context: from-queue
+Exten: 103
+CallerIDNum: <unknown>
+Uniqueid: 1798200114.85
+Linkedid: 1798200114.81
+
+Event: DialBegin
+Channel: PJSIP/100-00000041
+Context: from-internal
+Exten: 600
+CallerIDNum: 100
+Uniqueid: 1798200114.81
+Linkedid: 1798200114.81
+DestChannel: Local/103@from-queue-00000009;1
+DestUniqueid: 1798200114.84
+DestCallerIDNum: 600
+
+Event: Newchannel
+Channel: PJSIP/101-00000042
+Context: from-internal
+Exten: s
+CallerIDNum: 101
+Uniqueid: 1798200114.86
+Linkedid: 1798200114.81
+
+Event: Newchannel
+Channel: PJSIP/103-00000043
+Context: from-internal
+Exten: s
+CallerIDNum: 103
+Uniqueid: 1798200114.87
+Linkedid: 1798200114.81
+
+Event: DialBegin
+Channel: Local/101@from-queue-00000008;2
+Context: from-queue
+Exten: 101
+CallerIDNum: 100
+Uniqueid: 1798200114.83
+Linkedid: 1798200114.81
+DestChannel: PJSIP/101-00000042
+DestUniqueid: 1798200114.86
+DestCallerIDNum: 101
+
+Event: Newchannel
+Channel: PJSIP/100-00000044
+Context: from-internal
+Exten: 87010000001
+CallerIDNum: 100
+Uniqueid: 1798200114.88
+Linkedid: 1798200114.88
+
+Event: VarSet
+Channel: PJSIP/100-00000044
+Context: from-internal
+Exten: 87010000001
+CallerIDNum: 100
+Uniqueid: 1798200114.88
+Linkedid: 1798200114.88
+Variable: MIXMONITOR_FILENAME
+Value: /tmp/rec-1798200114.88.wav
+
+Event: DialBegin
+Channel: Local/103@from-queue-00000009;2
+Context: from-queue
+Exten: 103
+CallerIDNum: 100
+Uniqueid: 1798200114.85
+Linkedid: 1798200114.81
+DestChannel: PJSIP/103-00000043
+DestUniqueid: 1798200114.87
+DestCallerIDNum: 103
+
+Event: Newchannel
+Channel: PJSIP/trunk-00000045
+Context: from-pstn
+Exten: s
+CallerIDNum: <unknown>
+Uniqueid: 1798200114.89
+Linkedid: 1798200114.88
+
+Event: DialBegin
+Channel: PJSIP/100-00000044
+Context: from-internal
+Exten: 87010000001
+CallerIDNum: 100
+Uniqueid: 1798200114.88
+Linkedid: 1798200114.88
+DestChannel: PJSIP/trunk-00000045
+DestUniqueid: 1798200114.89
+DestCallerIDNum: 87010000001
+
+Event: DialEnd
+Channel: PJSIP/100-00000044
+Context: from-internal
+Exten: 87010000001
+CallerIDNum: 100
+Uniqueid: 1798200114.88
+Linkedid: 1798200114.88
+DestChannel: PJSIP/trunk-00000045
+DestUniqueid: 1798200114.89
+DestCallerIDNum: 87010000001
+DialStatus: ANSWER
+
+Event: Newchannel
+Channel: PJSIP/100-00000046
+Context: from-internal
+Exten: 87010000100
+CallerIDNum: 100
+Uniqueid: 1798200114.90
+Linkedid: 1798200114.90
+
+Event: Newchannel
+Channel: PJSIP/100-00000047
+Context: from-internal
+Exten: 103
+CallerIDNum: 100
+Uniqueid: 1798200114.91
+Linkedid: 1798200114.91
+
+Event: Newchannel
+Channel: PJSIP/103-00000048
+Context: from-internal
+Exten: s
+CallerIDNum: 103
+Uniqueid: 1798200114.92
+Linkedid: 1798200114.91
+
+Event: VarSet
+Channel: PJSIP/100-00000046
+Context: from-internal
+Exten: 87010000100
+CallerIDNum: 100
+Uniqueid: 1798200114.90
+Linkedid: 1798200114.90
+Variable: MIXMONITOR_FILENAME
+Value: /tmp/rec-1798200114.90.wav
+
+Event: Newchannel
+Channel: PJSIP/trunk-00000049
+Context: from-pstn
+Exten: 1004
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.93
+Linkedid: 1798200114.93
+
+Event: Newchannel
+Channel: PJSIP/trunk-0000004a
+Context: from-pstn
+Exten: s
+CallerIDNum: <unknown>
+Uniqueid: 1798200114.94
+Linkedid: 1798200114.90
+
+Event: DialBegin
+Channel: PJSIP/100-00000046
+Context: from-internal
+Exten: 87010000100
+CallerIDNum: 100
+Uniqueid: 1798200114.90
+Linkedid: 1798200114.90
+DestChannel: PJSIP/trunk-0000004a
+DestUniqueid: 1798200114.94
+DestCallerIDNum: 87010000100
+
+Event: Newchannel
+Channel: PJSIP/trunk-0000004b
+Context: from-pstn
+Exten: 1007
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.95
+Linkedid: 1798200114.95
+
+Event: DialBegin
+Channel: PJSIP/100-00000047
+Context: from-internal
+Exten: 103
+CallerIDNum: 100
+Uniqueid: 1798200114.91
+Linkedid: 1798200114.91
+DestChannel: PJSIP/103-00000048
+DestUniqueid: 1798200114.92
+DestCallerIDNum: 103
+
+Event: DialEnd
+Channel: PJSIP/100-00000046
+Context: from-internal
+Exten: 87010000100
+CallerIDNum: 100
+Uniqueid: 1798200114.90
+Linkedid: 1798200114.90
+DestChannel: PJSIP/trunk-0000004a
+DestUniqueid: 1798200114.94
+DestCallerIDNum: 87010000100
+DialStatus: ANSWER
+
+Event: Newchannel
+Channel: PJSIP/100-0000004c
+Context: from-internal
+Exten: 87010000004
+CallerIDNum: 100
+Uniqueid: 1798200114.96
+Linkedid: 1798200114.96
+
+Event: VarSet
+Channel: PJSIP/100-0000004c
+Context: from-internal
+Exten: 87010000004
+CallerIDNum: 100
+Uniqueid: 1798200114.96
+Linkedid: 1798200114.96
+Variable: MIXMONITOR_FILENAME
+Value: /tmp/rec-1798200114.96.wav
+
+Event: Newchannel
+Channel: PJSIP/trunk-0000004d
+Context: from-pstn
+Exten: s
+CallerIDNum: <unknown>
+Uniqueid: 1798200114.97
+Linkedid: 1798200114.96
+
+Event: Newchannel
+Channel: PJSIP/trunk-0000004e
+Context: from-pstn
+Exten: 1000
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.98
+Linkedid: 1798200114.98
+
+Event: Newchannel
+Channel: PJSIP/100-0000004f
+Context: from-internal
+Exten: *43
+CallerIDNum: 100
+Uniqueid: 1798200114.99
+Linkedid: 1798200114.99
+
+Event: VarSet
+Channel: PJSIP/trunk-0000004e
+Context: from-pstn
+Exten: 1000
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.98
+Linkedid: 1798200114.98
+Variable: MIXMONITOR_FILENAME
+Value: /tmp/rec-1798200114.98.wav
+
+Event: Newchannel
+Channel: PJSIP/100-00000050
+Context: from-internal
+Exten: s
+CallerIDNum: 100
+Uniqueid: 1798200114.100
+Linkedid: 1798200114.98
+
+Event: DialBegin
+Channel: PJSIP/trunk-0000004e
+Context: from-pstn
+Exten: 1000
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.98
+Linkedid: 1798200114.98
+DestChannel: PJSIP/100-00000050
+DestUniqueid: 1798200114.100
+DestCallerIDNum: 100
+
+Event: DialBegin
+Channel: PJSIP/100-0000004c
+Context: from-internal
+Exten: 87010000004
+CallerIDNum: 100
+Uniqueid: 1798200114.96
+Linkedid: 1798200114.96
+DestChannel: PJSIP/trunk-0000004d
+DestUniqueid: 1798200114.97
+DestCallerIDNum: 87010000004
+
+Event: Newchannel
+Channel: PJSIP/trunk-00000051
+Context: from-pstn
+Exten: 1008
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.101
+Linkedid: 1798200114.101
+
+Event: DialEnd
+Channel: PJSIP/trunk-0000004e
+Context: from-pstn
+Exten: 1000
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.98
+Linkedid: 1798200114.98
+DestChannel: PJSIP/100-00000050
+DestUniqueid: 1798200114.100
+DestCallerIDNum: 100
+DialStatus: ANSWER
+
+Event: DialEnd
+Channel: PJSIP/100-0000004c
+Context: from-internal
+Exten: 87010000004
+CallerIDNum: 100
+Uniqueid: 1798200114.96
+Linkedid: 1798200114.96
+DestChannel: PJSIP/trunk-0000004d
+DestUniqueid: 1798200114.97
+DestCallerIDNum: 87010000004
+DialStatus: CONGESTION
+
+Event: Hangup
+Channel: PJSIP/trunk-00000051
+Context: from-pstn
+Exten: 1008
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.101
+Linkedid: 1798200114.101
+
+Event: Hangup
+Channel: PJSIP/trunk-0000004d
+Context: from-pstn
+Exten: 87010000004
+CallerIDNum: 87010000004
+Uniqueid: 1798200114.97
+Linkedid: 1798200114.96
+
+Event: Hangup
+Channel: PJSIP/100-0000004c
+Context: from-internal
+Exten: 87010000004
+CallerIDNum: 100
+Uniqueid: 1798200114.96
+Linkedid: 1798200114.96
+
+Event: Newchannel
+Channel: PJSIP/trunk-00000052
+Context: from-pstn
+Exten: 1005
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.102
+Linkedid: 1798200114.102
+
+Event: Newchannel
+Channel: PJSIP/101-00000053
+Context: from-internal
+Exten: s
+CallerIDNum: 101
+Uniqueid: 1798200114.103
+Linkedid: 1798200114.102
+
+Event: DialBegin
+Channel: PJSIP/trunk-00000052
+Context: from-pstn
+Exten: 1005
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.102
+Linkedid: 1798200114.102
+DestChannel: PJSIP/101-00000053
+DestUniqueid: 1798200114.103
+DestCallerIDNum: 101
+
+Event: Newchannel
+Channel: PJSIP/100-00000054
+Context: from-internal
+Exten: 87010000003
+CallerIDNum: 100
+Uniqueid: 1798200114.104
+Linkedid: 1798200114.104
+
+Event: VarSet
+Channel: PJSIP/100-00000054
+Context: from-internal
+Exten: 87010000003
+CallerIDNum: 100
+Uniqueid: 1798200114.104
+Linkedid: 1798200114.104
+Variable: MIXMONITOR_FILENAME
+Value: /tmp/rec-1798200114.104.wav
+
+Event: Newchannel
+Channel: PJSIP/trunk-00000055
+Context: from-pstn
+Exten: s
+CallerIDNum: <unknown>
+Uniqueid: 1798200114.105
+Linkedid: 1798200114.104
+
+Event: DialBegin
+Channel: PJSIP/100-00000054
+Context: from-internal
+Exten: 87010000003
+CallerIDNum: 100
+Uniqueid: 1798200114.104
+Linkedid: 1798200114.104
+DestChannel: PJSIP/trunk-00000055
+DestUniqueid: 1798200114.105
+DestCallerIDNum: 87010000003
+
+Event: Newchannel
+Channel: PJSIP/trunk-00000056
+Context: from-pstn
+Exten: 1006
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.106
+Linkedid: 1798200114.106
+
+Event: Newchannel
+Channel: PJSIP/trunk-00000057
+Context: from-pstn
+Exten: s
+CallerIDNum: <unknown>
+Uniqueid: 1798200114.107
+Linkedid: 1798200114.106
+
+Event: DialBegin
+Channel: PJSIP/trunk-00000056
+Context: from-pstn
+Exten: 1006
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.106
+Linkedid: 1798200114.106
+DestChannel: PJSIP/trunk-00000057
+DestUniqueid: 1798200114.107
+DestCallerIDNum: 1006
+
+Event: DialEnd
+Channel: PJSIP/trunk-00000056
+Context: from-pstn
+Exten: 1006
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.106
+Linkedid: 1798200114.106
+DestChannel: PJSIP/trunk-00000057
+DestUniqueid: 1798200114.107
+DestCallerIDNum: 1006
+DialStatus: ANSWER
+
+Event: DialEnd
+Channel: PJSIP/trunk-00000037
+Context: from-pstn
+Exten: 1003
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.71
+Linkedid: 1798200114.71
+DestChannel: PJSIP/101-00000039
+DestUniqueid: 1798200114.73
+DestCallerIDNum: 101
+DialStatus: CANCEL
+
+Event: DialEnd
+Channel: PJSIP/trunk-00000037
+Context: from-pstn
+Exten: 1003
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.71
+Linkedid: 1798200114.71
+DestChannel: PJSIP/103-00000038
+DestUniqueid: 1798200114.72
+DestCallerIDNum: 103
+DialStatus: ANSWER
+
+Event: Hangup
+Channel: PJSIP/101-00000039
+Context: from-internal
+Exten: 1003
+CallerIDNum: 101
+Uniqueid: 1798200114.73
+Linkedid: 1798200114.71
+
+Event: DialEnd
+Channel: Local/103@from-queue-00000009;2
+Context: from-queue
+Exten: 103
+CallerIDNum: 100
+Uniqueid: 1798200114.85
+Linkedid: 1798200114.81
+DestChannel: PJSIP/103-00000043
+DestUniqueid: 1798200114.87
+DestCallerIDNum: 103
+DialStatus: ANSWER
+
+Event: DialEnd
+Channel: PJSIP/100-00000041
+Context: from-internal
+Exten: 600
+CallerIDNum: 100
+Uniqueid: 1798200114.81
+Linkedid: 1798200114.81
+DestChannel: Local/103@from-queue-00000009;1
+DestUniqueid: 1798200114.84
+DestCallerIDNum: 103
+DialStatus: ANSWER
+
+Event: DialEnd
+Channel: PJSIP/100-00000041
+Context: from-internal
+Exten: 600
+CallerIDNum: 100
+Uniqueid: 1798200114.81
+Linkedid: 1798200114.81
+DestChannel: Local/101@from-queue-00000008;1
+DestUniqueid: 1798200114.82
+DestCallerIDNum: 101
+DialStatus: CANCEL
+
+Event: DialEnd
+Channel: PJSIP/100-00000041
+Context: from-internal
+Exten: 600
+CallerIDNum: 100
+Uniqueid: 1798200114.81
+Linkedid: 1798200114.81
+DestChannel: Local/101@from-queue-00000008;1
+DestUniqueid: 1798200114.82
+DestCallerIDNum: 101
+DialStatus: CANCEL
+
+Event: Hangup
+Channel: Local/101@from-queue-00000008;1
+Context: from-queue
+Exten: 600
+CallerIDNum: 101
+Uniqueid: 1798200114.82
+Linkedid: 1798200114.81
+
+Event: DialEnd
+Channel: Local/101@from-queue-00000008;2
+Context: from-queue
+Exten: 101
+CallerIDNum: 100
+Uniqueid: 1798200114.83
+Linkedid: 1798200114.81
+DestChannel: PJSIP/101-00000042
+DestUniqueid: 1798200114.86
+DestCallerIDNum: 101
+DialStatus: CANCEL
+
+Event: Hangup
+Channel: Local/101@from-queue-00000008;2
+Context: from-queue
+Exten: 101
+CallerIDNum: 100
+Uniqueid: 1798200114.83
+Linkedid: 1798200114.81
+
+Event: Hangup
+Channel: PJSIP/101-00000042
+Context: from-internal
+Exten: 101
+CallerIDNum: 101
+Uniqueid: 1798200114.86
+Linkedid: 1798200114.81
+
+Event: Newchannel
+Channel: Local/101@from-queue-0000000a;1
+Context: from-queue
+Exten: 101
+CallerIDNum: <unknown>
+Uniqueid: 1798200115.108
+Linkedid: 1798200114.93
+
+Event: Newchannel
+Channel: Local/101@from-queue-0000000a;2
+Context: from-queue
+Exten: 101
+CallerIDNum: <unknown>
+Uniqueid: 1798200115.109
+Linkedid: 1798200114.93
+
+Event: DialBegin
+Channel: PJSIP/trunk-00000049
+Context: from-pstn
+Exten: 1004
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.93
+Linkedid: 1798200114.93
+DestChannel: Local/101@from-queue-0000000a;1
+DestUniqueid: 1798200115.108
+DestCallerIDNum: 1004
+
+Event: Newchannel
+Channel: Local/103@from-queue-0000000b;1
+Context: from-queue
+Exten: 103
+CallerIDNum: <unknown>
+Uniqueid: 1798200115.110
+Linkedid: 1798200114.93
+
+Event: Newchannel
+Channel: PJSIP/101-00000058
+Context: from-internal
+Exten: s
+CallerIDNum: 101
+Uniqueid: 1798200115.112
+Linkedid: 1798200114.93
+
+Event: Newchannel
+Channel: Local/103@from-queue-0000000b;2
+Context: from-queue
+Exten: 103
+CallerIDNum: <unknown>
+Uniqueid: 1798200115.111
+Linkedid: 1798200114.93
+
+Event: DialBegin
+Channel: PJSIP/trunk-00000049
+Context: from-pstn
+Exten: 1004
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.93
+Linkedid: 1798200114.93
+DestChannel: Local/103@from-queue-0000000b;1
+DestUniqueid: 1798200115.110
+DestCallerIDNum: 1004
+
+Event: Newchannel
+Channel: PJSIP/103-00000059
+Context: from-internal
+Exten: s
+CallerIDNum: 103
+Uniqueid: 1798200115.113
+Linkedid: 1798200114.93
+
+Event: DialBegin
+Channel: Local/101@from-queue-0000000a;2
+Context: from-queue
+Exten: 101
+CallerIDNum: 87010000001
+Uniqueid: 1798200115.109
+Linkedid: 1798200114.93
+DestChannel: PJSIP/101-00000058
+DestUniqueid: 1798200115.112
+DestCallerIDNum: 101
+
+Event: DialBegin
+Channel: Local/103@from-queue-0000000b;2
+Context: from-queue
+Exten: 103
+CallerIDNum: 87010000001
+Uniqueid: 1798200115.111
+Linkedid: 1798200114.93
+DestChannel: PJSIP/103-00000059
+DestUniqueid: 1798200115.113
+DestCallerIDNum: 103
+
+Event: DialEnd
+Channel: PJSIP/100-00000047
+Context: from-internal
+Exten: 103
+CallerIDNum: 100
+Uniqueid: 1798200114.91
+Linkedid: 1798200114.91
+DestChannel: PJSIP/103-00000048
+DestUniqueid: 1798200114.92
+DestCallerIDNum: 103
+DialStatus: ANSWER
+
+Event: Hangup
+Channel: PJSIP/100-0000003e
+Context: from-internal
+CallerIDNum: 100
+Uniqueid: 1798200114.78
+Linkedid: 1798200114.77
+
+Event: Newchannel
+Channel: PJSIP/103-0000005a
+Context: from-internal
+Exten: s
+CallerIDNum: 103
+Uniqueid: 1798200116.114
+Linkedid: 1798200114.77
+
+Event: DialBegin
+Channel: PJSIP/trunk-0000003d
+Context: from-internal
+Exten: 103
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.77
+Linkedid: 1798200114.77
+DestChannel: PJSIP/103-0000005a
+DestUniqueid: 1798200116.114
+DestCallerIDNum: 103
+
+Event: DialEnd
+Channel: Local/103@from-queue-0000000b;2
+Context: from-queue
+Exten: 103
+CallerIDNum: 87010000001
+Uniqueid: 1798200115.111
+Linkedid: 1798200114.93
+DestChannel: PJSIP/103-00000059
+DestUniqueid: 1798200115.113
+DestCallerIDNum: 103
+DialStatus: ANSWER
+
+Event: DialEnd
+Channel: PJSIP/trunk-00000049
+Context: from-pstn
+Exten: 1004
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.93
+Linkedid: 1798200114.93
+DestChannel: Local/103@from-queue-0000000b;1
+DestUniqueid: 1798200115.110
+DestCallerIDNum: 103
+DialStatus: ANSWER
+
+Event: DialEnd
+Channel: PJSIP/trunk-00000049
+Context: from-pstn
+Exten: 1004
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.93
+Linkedid: 1798200114.93
+DestChannel: Local/101@from-queue-0000000a;1
+DestUniqueid: 1798200115.108
+DestCallerIDNum: 101
+DialStatus: CANCEL
+
+Event: DialEnd
+Channel: PJSIP/trunk-00000049
+Context: from-pstn
+Exten: 1004
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.93
+Linkedid: 1798200114.93
+DestChannel: Local/101@from-queue-0000000a;1
+DestUniqueid: 1798200115.108
+DestCallerIDNum: 101
+DialStatus: CANCEL
+
+Event: Hangup
+Channel: Local/101@from-queue-0000000a;1
+Context: from-queue
+Exten: 1004
+CallerIDNum: 101
+Uniqueid: 1798200115.108
+Linkedid: 1798200114.93
+
+Event: DialEnd
+Channel: Local/101@from-queue-0000000a;2
+Context: from-queue
+Exten: 101
+CallerIDNum: 87010000001
+Uniqueid: 1798200115.109
+Linkedid: 1798200114.93
+DestChannel: PJSIP/101-00000058
+DestUniqueid: 1798200115.112
+DestCallerIDNum: 101
+DialStatus: CANCEL
+
+Event: Hangup
+Channel: PJSIP/101-00000058
+Context: from-internal
+Exten: 101
+CallerIDNum: 101
+Uniqueid: 1798200115.112
+Linkedid: 1798200114.93
+
+Event: Hangup
+Channel: Local/101@from-queue-0000000a;2
+Context: from-queue
+Exten: 101
+CallerIDNum: 87010000001
+Uniqueid: 1798200115.109
+Linkedid: 1798200114.93
+
+Event: Hangup
+Channel: PJSIP/100-00000046
+Context: from-internal
+Exten: 87010000100
+CallerIDNum: 100
+Uniqueid: 1798200114.90
+Linkedid: 1798200114.90
+
+Event: Newchannel
+Channel: PJSIP/103-0000005b
+Context: from-internal
+Exten: s
+CallerIDNum: 103
+Uniqueid: 1798200116.115
+Linkedid: 1798200114.90
+
+Event: DialBegin
+Channel: PJSIP/trunk-0000004a
+Context: from-internal
+Exten: 103
+CallerIDNum: 87010000100
+Uniqueid: 1798200114.94
+Linkedid: 1798200114.90
+DestChannel: PJSIP/103-0000005b
+DestUniqueid: 1798200116.115
+DestCallerIDNum: 103
+
+Event: DialEnd
+Channel: PJSIP/trunk-00000052
+Context: from-pstn
+Exten: 1005
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.102
+Linkedid: 1798200114.102
+DestChannel: PJSIP/101-00000053
+DestUniqueid: 1798200114.103
+DestCallerIDNum: 101
+DialStatus: NOANSWER
+
+Event: Newexten
+Channel: PJSIP/trunk-00000052
+Context: from-pstn
+Exten: 1005
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.102
+Linkedid: 1798200114.102
+Application: VoiceMail
+AppData: 105@default,su
+
+Event: Hangup
+Channel: PJSIP/101-00000053
+Context: from-internal
+Exten: 1005
+CallerIDNum: 101
+Uniqueid: 1798200114.103
+Linkedid: 1798200114.102
+
+Event: DialEnd
+Channel: PJSIP/trunk-0000003f
+Context: from-pstn
+Exten: 1001
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.79
+Linkedid: 1798200114.79
+DestChannel: PJSIP/101-00000040
+DestUniqueid: 1798200114.80
+DestCallerIDNum: 101
+DialStatus: NOANSWER
+
+Event: Hangup
+Channel: PJSIP/101-00000040
+Context: from-internal
+Exten: 1001
+CallerIDNum: 101
+Uniqueid: 1798200114.80
+Linkedid: 1798200114.79
+
+Event: Hangup
+Channel: PJSIP/trunk-0000003f
+Context: from-pstn
+Exten: 1001
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.79
+Linkedid: 1798200114.79
+
+Event: DialEnd
+Channel: PJSIP/trunk-0000003d
+Context: from-internal
+Exten: 103
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.77
+Linkedid: 1798200114.77
+DestChannel: PJSIP/103-0000005a
+DestUniqueid: 1798200116.114
+DestCallerIDNum: 103
+DialStatus: ANSWER
+
+Event: DialEnd
+Channel: PJSIP/trunk-0000004a
+Context: from-internal
+Exten: 103
+CallerIDNum: 87010000100
+Uniqueid: 1798200114.94
+Linkedid: 1798200114.90
+DestChannel: PJSIP/103-0000005b
+DestUniqueid: 1798200116.115
+DestCallerIDNum: 103
+DialStatus: ANSWER
+
+Event: Hangup
+Channel: PJSIP/trunk-0000004b
+Context: from-pstn
+Exten: 1007
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.95
+Linkedid: 1798200114.95
+
+Event: DialEnd
+Channel: PJSIP/100-00000054
+Context: from-internal
+Exten: 87010000003
+CallerIDNum: 100
+Uniqueid: 1798200114.104
+Linkedid: 1798200114.104
+DestChannel: PJSIP/trunk-00000055
+DestUniqueid: 1798200114.105
+DestCallerIDNum: 87010000003
+DialStatus: NOANSWER
+
+Event: Hangup
+Channel: PJSIP/100-00000054
+Context: from-internal
+Exten: 87010000003
+CallerIDNum: 100
+Uniqueid: 1798200114.104
+Linkedid: 1798200114.104
+
+Event: Hangup
+Channel: PJSIP/trunk-00000055
+Context: from-pstn
+Exten: 87010000003
+CallerIDNum: 87010000003
+Uniqueid: 1798200114.105
+Linkedid: 1798200114.104
+
+Event: Hangup
+Channel: PJSIP/trunk-00000045
+Context: from-pstn
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.89
+Linkedid: 1798200114.88
+
+Event: Hangup
+Channel: PJSIP/100-00000044
+Context: from-internal
+Exten: 87010000001
+CallerIDNum: 100
+Uniqueid: 1798200114.88
+Linkedid: 1798200114.88
+
+Event: Hangup
+Channel: PJSIP/100-00000050
+Context: from-internal
+CallerIDNum: 100
+Uniqueid: 1798200114.100
+Linkedid: 1798200114.98
+
+Event: Hangup
+Channel: PJSIP/trunk-0000004e
+Context: from-pstn
+Exten: 1000
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.98
+Linkedid: 1798200114.98
+
+Event: Hangup
+Channel: PJSIP/trunk-00000057
+Context: from-pstn
+CallerIDNum: 1006
+Uniqueid: 1798200114.107
+Linkedid: 1798200114.106
+
+Event: Hangup
+Channel: PJSIP/trunk-00000056
+Context: from-pstn
+Exten: 1006
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.106
+Linkedid: 1798200114.106
+
+Event: Hangup
+Channel: PJSIP/100-0000002f
+Context: from-internal
+Exten: 87010000101
+CallerIDNum: 87010000101
+Uniqueid: 1798200114.59
+Linkedid: 1798200114.59
+
+Event: Hangup
+Channel: PJSIP/trunk-00000032
+Context: from-pstn
+CallerIDNum: 87010000101
+Uniqueid: 1798200114.66
+Linkedid: 1798200114.59
+
+Event: Hangup
+Channel: PJSIP/100-00000030
+Context: from-internal
+CallerIDNum: 100
+Uniqueid: 1798200114.64
+Linkedid: 1798200114.62
+
+Event: Hangup
+Channel: Local/100@from-internal-00000007;2
+Context: from-internal
+Exten: 100
+CallerIDNum: 87010000103
+Uniqueid: 1798200114.63
+Linkedid: 1798200114.62
+
+Event: Hangup
+Channel: Local/100@from-internal-00000006;2
+Context: from-internal
+Exten: 100
+CallerIDNum: 87010000102
+Uniqueid: 1798200114.61
+Linkedid: 1798200114.60
+
+Event: Hangup
+Channel: Local/100@from-internal-00000007;1
+Context: from-internal
+Exten: 87010000103
+CallerIDNum: 100
+Uniqueid: 1798200114.62
+Linkedid: 1798200114.62
+
+Event: Hangup
+Channel: Local/100@from-internal-00000006;1
+Context: from-internal
+Exten: 87010000102
+CallerIDNum: 100
+Uniqueid: 1798200114.60
+Linkedid: 1798200114.60
+
+Event: Hangup
+Channel: PJSIP/100-00000031
+Context: from-internal
+CallerIDNum: 100
+Uniqueid: 1798200114.65
+Linkedid: 1798200114.60
+
+Event: Hangup
+Channel: PJSIP/trunk-00000034
+Context: from-pstn
+CallerIDNum: 87010000103
+Uniqueid: 1798200114.68
+Linkedid: 1798200114.62
+
+Event: Hangup
+Channel: PJSIP/trunk-00000033
+Context: from-pstn
+CallerIDNum: 87010000102
+Uniqueid: 1798200114.67
+Linkedid: 1798200114.60
+
+Event: Hangup
+Channel: PJSIP/103-00000038
+Context: from-internal
+CallerIDNum: 103
+Uniqueid: 1798200114.72
+Linkedid: 1798200114.71
+
+Event: Hangup
+Channel: PJSIP/trunk-00000037
+Context: from-pstn
+Exten: 1003
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.71
+Linkedid: 1798200114.71
+
+Event: Hangup
+Channel: PJSIP/103-00000043
+Context: from-internal
+CallerIDNum: 103
+Uniqueid: 1798200114.87
+Linkedid: 1798200114.81
+
+Event: Hangup
+Channel: Local/103@from-queue-00000009;2
+Context: from-queue
+Exten: 103
+CallerIDNum: 100
+Uniqueid: 1798200114.85
+Linkedid: 1798200114.81
+
+Event: Hangup
+Channel: Local/103@from-queue-00000009;1
+Context: from-queue
+Exten: 600
+CallerIDNum: 103
+Uniqueid: 1798200114.84
+Linkedid: 1798200114.81
+
+Event: Hangup
+Channel: PJSIP/100-00000041
+Context: from-internal
+Exten: 600
+CallerIDNum: 100
+Uniqueid: 1798200114.81
+Linkedid: 1798200114.81
+
+Event: Hangup
+Channel: PJSIP/100-0000004f
+Context: from-internal
+Exten: *43
+CallerIDNum: 100
+Uniqueid: 1798200114.99
+Linkedid: 1798200114.99
+
+Event: Hangup
+Channel: PJSIP/103-00000048
+Context: from-internal
+CallerIDNum: 103
+Uniqueid: 1798200114.92
+Linkedid: 1798200114.91
+
+Event: Hangup
+Channel: PJSIP/100-00000047
+Context: from-internal
+Exten: 103
+CallerIDNum: 100
+Uniqueid: 1798200114.91
+Linkedid: 1798200114.91
+
+Event: Hangup
+Channel: PJSIP/103-00000059
+Context: from-internal
+CallerIDNum: 103
+Uniqueid: 1798200115.113
+Linkedid: 1798200114.93
+
+Event: Hangup
+Channel: Local/103@from-queue-0000000b;2
+Context: from-queue
+Exten: 103
+CallerIDNum: 87010000001
+Uniqueid: 1798200115.111
+Linkedid: 1798200114.93
+
+Event: Hangup
+Channel: Local/103@from-queue-0000000b;1
+Context: from-queue
+Exten: 1004
+CallerIDNum: 103
+Uniqueid: 1798200115.110
+Linkedid: 1798200114.93
+
+Event: Hangup
+Channel: PJSIP/trunk-00000049
+Context: from-pstn
+Exten: 1004
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.93
+Linkedid: 1798200114.93
+
+Event: Hangup
+Channel: PJSIP/103-0000005a
+Context: from-internal
+CallerIDNum: 103
+Uniqueid: 1798200116.114
+Linkedid: 1798200114.77
+
+Event: Hangup
+Channel: PJSIP/trunk-0000003d
+Context: from-internal
+Exten: 103
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.77
+Linkedid: 1798200114.77
+
+Event: Hangup
+Channel: PJSIP/103-0000005b
+Context: from-internal
+CallerIDNum: 103
+Uniqueid: 1798200116.115
+Linkedid: 1798200114.90
+
+Event: Hangup
+Channel: PJSIP/trunk-0000004a
+Context: from-internal
+Exten: 103
+CallerIDNum: 87010000100
+Uniqueid: 1798200114.94
+Linkedid: 1798200114.90
+
+Event: VarSet
+Channel: PJSIP/trunk-00000052
+Context: from-pstn
+Exten: 1005
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.102
+Linkedid: 1798200114.102
+Variable: VM_MESSAGEFILE
+Value: /var/spool/asterisk/voicemail/default/105/INBOX/msg0000
+
+Event: Hangup
+Channel: PJSIP/trunk-00000052
+Context: from-pstn
+Exten: 1005
+CallerIDNum: 87010000001
+Uniqueid: 1798200114.102
+Linkedid: 1798200114.102
+
+Event: Newchannel
+Channel: PJSIP/trunk-0000005c
+Context: from-pstn
+Exten: 1010
+CallerIDNum: 87010000001
+Uniqueid: 1798200125.116
+Linkedid: 1798200125.116
+
+Event: Newchannel
+Channel: PJSIP/100-0000005d
+Context: from-internal
+Exten: s
+CallerIDNum: 100
+Uniqueid: 1798200125.117
+Linkedid: 1798200125.116
+
+Event: DialBegin
+Channel: PJSIP/trunk-0000005c
+Context: from-pstn
+Exten: 1010
+CallerIDNum: 87010000001
+Uniqueid: 1798200125.116
+Linkedid: 1798200125.116
+DestChannel: PJSIP/100-0000005d
+DestUniqueid: 1798200125.117
+DestCallerIDNum: 100
+
+Event: DialEnd
+Channel: PJSIP/trunk-0000005c
+Context: from-pstn
+Exten: 1010
+CallerIDNum: 87010000001
+Uniqueid: 1798200125.116
+Linkedid: 1798200125.116
+DestChannel: PJSIP/100-0000005d
+DestUniqueid: 1798200125.117
+DestCallerIDNum: 100
+DialStatus: ANSWER
+
+Event: Newchannel
+Channel: Local/103@from-internal-0000000c;1
+Context: from-internal
+Exten: 103
+CallerIDNum: <unknown>
+Uniqueid: 1798200127.118
+Linkedid: 1798200125.116
+
+Event: Newchannel
+Channel: Local/103@from-internal-0000000c;2
+Context: from-internal
+Exten: 103
+CallerIDNum: <unknown>
+Uniqueid: 1798200127.119
+Linkedid: 1798200125.116
+
+Event: Newchannel
+Channel: PJSIP/103-0000005e
+Context: from-internal
+Exten: s
+CallerIDNum: 103
+Uniqueid: 1798200127.120
+Linkedid: 1798200125.116
+
+Event: DialBegin
+Channel: Local/103@from-internal-0000000c;2
+Context: from-internal
+Exten: 103
+CallerIDNum: 100
+Uniqueid: 1798200127.119
+Linkedid: 1798200125.116
+DestChannel: PJSIP/103-0000005e
+DestUniqueid: 1798200127.120
+DestCallerIDNum: 103
+
+Event: DialEnd
+Channel: Local/103@from-internal-0000000c;2
+Context: from-internal
+Exten: 103
+CallerIDNum: 100
+Uniqueid: 1798200127.119
+Linkedid: 1798200125.116
+DestChannel: PJSIP/103-0000005e
+DestUniqueid: 1798200127.120
+DestCallerIDNum: 103
+DialStatus: ANSWER
+
+Event: DialEnd
+DestChannel: Local/103@from-internal-0000000c;1
+DestUniqueid: 1798200127.118
+DestCallerIDNum: 103
+DialStatus: ANSWER
+
+Event: Hangup
+Channel: PJSIP/100-0000005d
+Context: from-internal
+CallerIDNum: 100
+Uniqueid: 1798200125.117
+Linkedid: 1798200125.116
+
+Event: Hangup
+Channel: Local/103@from-internal-0000000c;2
+Context: from-internal
+Exten: 103
+CallerIDNum: 87010000001
+Uniqueid: 1798200127.119
+Linkedid: 1798200125.116
+
+Event: Hangup
+Channel: Local/103@from-internal-0000000c;1
+Context: from-internal
+Exten: 103
+CallerIDNum: 103
+Uniqueid: 1798200127.118
+Linkedid: 1798200125.116
+
+Event: Hangup
+Channel: PJSIP/103-0000005e
+Context: from-internal
+CallerIDNum: 103
+Uniqueid: 1798200127.120
+Linkedid: 1798200125.116
+
+Event: Hangup
+Channel: PJSIP/trunk-0000005c
+Context: from-pstn
+Exten: 1010
+CallerIDNum: 87010000001
+Uniqueid: 1798200125.116
+Linkedid: 1798200125.116

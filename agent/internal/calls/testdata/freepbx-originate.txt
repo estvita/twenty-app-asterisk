@@ -1,0 +1,170 @@
+Event: Newchannel
+CallerIDNum: 999
+Channel: PJSIP/999-0000007f
+Context: sales
+Exten: s
+Linkedid: 1700000000.1
+Uniqueid: 1700000000.1
+
+Event: DialBegin
+DestCallerIDNum: 77010000001
+DestChannel: PJSIP/999-0000007f
+DestContext: sales
+DestExten: s
+DestLinkedid: 1700000000.1
+DestUniqueid: 1700000000.1
+
+Event: Newstate
+CallerIDNum: 77010000001
+Channel: PJSIP/999-0000007f
+Context: sales
+Exten: s
+Linkedid: 1700000000.1
+Uniqueid: 1700000000.1
+
+Event: DialState
+DestCallerIDNum: 77010000001
+DestChannel: PJSIP/999-0000007f
+DestContext: sales
+DestExten: s
+DestLinkedid: 1700000000.1
+DestUniqueid: 1700000000.1
+DialStatus: RINGING
+
+Event: Newstate
+CallerIDNum: 77010000001
+Channel: PJSIP/999-0000007f
+Context: sales
+Exten: s
+Linkedid: 1700000000.1
+Uniqueid: 1700000000.1
+
+Event: DialEnd
+DestCallerIDNum: 77010000001
+DestChannel: PJSIP/999-0000007f
+DestContext: sales
+DestExten: s
+DestLinkedid: 1700000000.1
+DestUniqueid: 1700000000.1
+DialStatus: ANSWER
+
+Event: Newexten
+AppData: out-call.wav,ab,
+Application: MixMonitor
+CallerIDNum: 77010000001
+Channel: PJSIP/999-0000007f
+Context: sub-record-check
+Exten: recordcheck
+Linkedid: 1700000000.1
+Uniqueid: 1700000000.1
+
+Event: VarSet
+CallerIDNum: 77010000001
+Channel: PJSIP/999-0000007f
+Context: sub-record-check
+Exten: recordcheck
+Linkedid: 1700000000.1
+Uniqueid: 1700000000.1
+Value: /var/spool/asterisk/monitor/2026/01/02/out-call.wav
+Variable: MIXMONITOR_FILENAME
+
+Event: MixMonitorStart
+CallerIDNum: 77010000001
+Channel: PJSIP/999-0000007f
+Context: sub-record-check
+Exten: recordcheck
+Linkedid: 1700000000.1
+Uniqueid: 1700000000.1
+
+Event: Newchannel
+CallerIDNum: <unknown>
+Channel: PJSIP/trunk_1-00000080
+Context: from-trunk-1
+Exten: s
+Linkedid: 1700000000.1
+Uniqueid: 1700000000.3
+
+Event: DialBegin
+CallerIDNum: <unknown>
+Channel: PJSIP/999-0000007f
+Context: trunk-dial-with-exten
+DestCallerIDNum: +77010000001
+DestChannel: PJSIP/trunk_1-00000080
+DestContext: func-apply-sipheaders
+DestExten: s
+DestLinkedid: 1700000000.1
+DestUniqueid: 1700000000.3
+Exten: +77010000001
+Linkedid: 1700000000.1
+Uniqueid: 1700000000.1
+
+Event: Newstate
+CallerIDNum: +77010000001
+Channel: PJSIP/trunk_1-00000080
+Context: from-trunk-1
+Exten: +77010000001
+Linkedid: 1700000000.1
+Uniqueid: 1700000000.3
+
+Event: DialState
+CallerIDNum: <unknown>
+Channel: PJSIP/999-0000007f
+Context: trunk-dial-with-exten
+DestCallerIDNum: +77010000001
+DestChannel: PJSIP/trunk_1-00000080
+DestContext: from-trunk-1
+DestExten: +77010000001
+DestLinkedid: 1700000000.1
+DestUniqueid: 1700000000.3
+DialStatus: RINGING
+Exten: +77010000001
+Linkedid: 1700000000.1
+Uniqueid: 1700000000.1
+
+Event: DialState
+CallerIDNum: <unknown>
+Channel: PJSIP/999-0000007f
+Context: trunk-dial-with-exten
+DestCallerIDNum: +77010000001
+DestChannel: PJSIP/trunk_1-00000080
+DestContext: from-trunk-1
+DestExten: +77010000001
+DestLinkedid: 1700000000.1
+DestUniqueid: 1700000000.3
+DialStatus: PROGRESS
+Exten: +77010000001
+Linkedid: 1700000000.1
+Uniqueid: 1700000000.1
+
+Event: DialEnd
+CallerIDNum: <unknown>
+Channel: PJSIP/999-0000007f
+Context: trunk-dial-with-exten
+DestCallerIDNum: +77010000001
+DestChannel: PJSIP/trunk_1-00000080
+DestContext: from-trunk-1
+DestExten: +77010000001
+DestLinkedid: 1700000000.1
+DestUniqueid: 1700000000.3
+DialStatus: CANCEL
+Exten: +77010000001
+Linkedid: 1700000000.1
+Uniqueid: 1700000000.1
+
+Event: Hangup
+CallerIDNum: +77010000001
+Cause: 16
+Channel: PJSIP/trunk_1-00000080
+Context: from-trunk-1
+Exten: +77010000001
+Linkedid: 1700000000.1
+Uniqueid: 1700000000.3
+
+Event: Hangup
+CallerIDNum: <unknown>
+Cause: 16
+Channel: PJSIP/999-0000007f
+Context: macro-hangupcall
+Exten: s
+Linkedid: 1700000000.1
+Uniqueid: 1700000000.1

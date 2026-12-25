@@ -1,0 +1,20 @@
+[Unit]
+Description=Twenty agent for Asterisk
+After=network-online.target asterisk.service
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/local/bin/twenty-agent
+User=asterisk
+Group=asterisk
+StateDirectory=twenty-agent
+StateDirectoryMode=0700
+Restart=always
+RestartSec=5
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target
