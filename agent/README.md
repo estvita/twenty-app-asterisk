@@ -27,6 +27,12 @@ in Twenty.
    Asterisk lists PJSIP phones and trunks only with the `system` permission. Without it contexts still appear, but only
    as calls use them, and click-to-call does not work. `originate` is only for click-to-call.
 
+   Asterisk knows the user after a reload, which does not interrupt calls. FreePBX does it with **Apply Config**:
+
+   ```bash
+   asterisk -rx "manager reload"
+   ```
+
    On a hardware PBX add the user in its web interface and permit the address of the agent's server.
 
 2. Download the program as root. Take `amd64`, `arm64`, `armv7` or `386`, whichever fits the server (`uname -m`):
@@ -106,6 +112,7 @@ call was not reported.
 | --- | --- |
 | Group or queue | the phone that answered |
 | Transfer of an incoming call | the last phone that answered |
+| Queue that calls a mobile | the number of the mobile, as the queue dials it |
 | Transfer of an outgoing call | the employee who placed the call |
 | Missed call | the phone that rang last |
 
@@ -177,8 +184,8 @@ Twenty must reach the agent, so click-to-call needs one open port:
    ```
 
    With a certificate the agent answers over `https`. A renewed certificate needs no restart; the user `asterisk` must
-   be able to read both files. Leave `cert` and `key` empty behind a web server that has its own certificate, or when
-   Twenty is in the same local network.
+   be able to read both files. Leave `cert` and `key` empty [behind a web server](#behind-a-web-server) that has its own
+   certificate, or when Twenty is in the same local network.
 
 2. If the agent is behind a router, forward the port to it. Where possible, let in only the address of your Twenty.
 3. Enter the address, such as `https://pbx.example.com:8443`, in the settings of the app under **Click-to-call** and
@@ -188,6 +195,29 @@ Twenty must reach the agent, so click-to-call needs one open port:
 
 The agent accepts only requests signed with the secret, each one once and within 5 minutes. It dials only digits, so
 service codes such as `*98` cannot be started from Twenty.
+
+### Behind a web server
+
+When the PBX already has a web server with a certificate, the agent needs no certificate and no open port of its own. Let
+it listen only on the server itself, on any free port, and restart it:
+
+```ini
+[http]
+listen = 127.0.0.1:8020
+cert =
+key =
+```
+
+Give it a path in the `server` block of nginx that listens on 443. Both slashes at the ends are needed:
+
+```nginx
+location /twenty-agent/ {
+    proxy_pass http://127.0.0.1:8020/;
+}
+```
+
+Check and load the settings with `nginx -t && systemctl reload nginx`. The address for Twenty is then
+`https://pbx.example.com/twenty-agent`.
 
 ## Build it yourself
 

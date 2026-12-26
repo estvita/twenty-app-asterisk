@@ -63,6 +63,8 @@ type State struct {
 
 	AnsweredAt *time.Time `json:"answered_at"`
 	AnsweredBy string     `json:"answered_by"`
+	// AnsweredLeg is the Uniqueid of the channel that AnsweredBy is read from.
+	AnsweredLeg string `json:"answered_leg"`
 	// ByLocal marks an extension read from a Local channel, which a real phone's channel replaces.
 	ByLocal bool   `json:"by_local"`
 	Rang    string `json:"rang"`
@@ -279,8 +281,10 @@ func (t *Tracker) dialEnd(m ami.Message) {
 	clientLeg := c.Legs[m.Get("DestUniqueid")]
 	if status == "ANSWER" && !c.Outgoing && !clientLeg {
 		ext, local := extension(dest), isLocal(dest)
-		if !local || (isNumber(ext) && (c.AnsweredBy == "" || c.ByLocal)) {
-			c.AnsweredBy, c.ByLocal = ext, local
+		// A phone that has hung up handed the call over, for example to a queue that calls a mobile.
+		_, onLine := c.Legs[c.AnsweredLeg]
+		if !local || (isNumber(ext) && (c.ByLocal || !onLine)) {
+			c.AnsweredBy, c.AnsweredLeg, c.ByLocal = ext, m.Get("DestUniqueid"), local
 		}
 	}
 	if m.Get("Uniqueid") != c.Master || c.AnsweredAt != nil {

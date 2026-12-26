@@ -195,6 +195,24 @@ func TestBlindTransferOfInbound(t *testing.T) {
 	}
 }
 
+// A phone or a voice bot answers and hands the call over to a queue whose member is a mobile behind a trunk.
+func TestTransferToMobileInQueue(t *testing.T) {
+	b := newBench(t)
+	b.play(inboundStart + `
+		DialEnd Uniqueid=1.1 Linkedid=1.1 DestUniqueid=1.2 DestChannel=PJSIP/100-00000002 DialStatus=ANSWER
+		Hangup Uniqueid=1.2 Linkedid=1.1
+		Newchannel Uniqueid=1.3 Linkedid=1.1 Channel=Local/77010000002@queue-mobile-00000001;1 Context=queue-mobile
+		Newchannel Uniqueid=1.4 Linkedid=1.1 Channel=Local/77010000002@queue-mobile-00000001;2 Context=queue-mobile
+		Newchannel Uniqueid=1.5 Linkedid=1.1 Channel=PJSIP/trunk-00000003 Context=from-pstn
+		DialEnd Uniqueid=1.4 Linkedid=1.1 DestUniqueid=1.5 DestChannel=PJSIP/trunk-00000003 DialStatus=ANSWER
+		DialEnd Uniqueid=1.1 Linkedid=1.1 DestUniqueid=1.3 DestChannel=Local/77010000002@queue-mobile-00000001;1 DialStatus=ANSWER
+		Hangup Uniqueid=1.5 Linkedid=1.1
+		Hangup Uniqueid=1.4 Linkedid=1.1
+		Hangup Uniqueid=1.3 Linkedid=1.1
+		Hangup Uniqueid=1.1 Linkedid=1.1`)
+	b.check(b.one(), Inbound, Answered, "87010000001", "77010000002")
+}
+
 func TestForwardToMobile(t *testing.T) {
 	b := newBench(t)
 	b.play(inboundStart + `

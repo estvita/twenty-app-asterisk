@@ -29,9 +29,11 @@ func TestVerify(t *testing.T) {
 		}
 	}
 	if Verify(secret, "/check", header("1800000000"), []byte("{}"), now) == nil ||
-		Verify(secret, "/dial", header("1800000000"), []byte("[]"), now) == nil ||
-		Verify(secret, "/dial", http.Header{}, nil, now) == nil {
+		Verify(secret, "/dial", header("1800000000"), []byte("[]"), now) == nil {
 		t.Error("a wrong signature is accepted")
+	}
+	if err := Verify(secret, "/dial", http.Header{}, nil, now); err == nil || strings.Contains(err.Error(), "secret") {
+		t.Errorf("a request without a signature: %v", err)
 	}
 }
 

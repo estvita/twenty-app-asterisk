@@ -88,6 +88,9 @@ const maxClockDifference = 5 * time.Minute
 // Verify checks a request that the app signed the same way.
 func Verify(secret, path string, header http.Header, body []byte, now time.Time) error {
 	timestamp := header.Get(timestampHeader)
+	if header.Get(SignatureHeader) == "" {
+		return errors.New("no signature: the request is not from Twenty")
+	}
 	if !hmac.Equal([]byte(Sign(secret, timestamp, path, body)), []byte(header.Get(SignatureHeader))) {
 		return errors.New("wrong signature: the secret in config.ini differs from the one in Twenty")
 	}

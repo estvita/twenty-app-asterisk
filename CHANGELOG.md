@@ -2,6 +2,13 @@
 
 The app and the agent have the same version.
 
+## 0.1.2
+
+- Agent: an incoming call that is handed over to a queue with a mobile phone shows the mobile, not the phone or the bot
+  that answered first.
+- Agent: the log tells a request without a signature from one with a wrong secret.
+- Agent guide: reloading the AMI users, and click-to-call behind nginx.
+
 ## 0.1.1
 
 - README: the shorter way to install the app on a self-hosted Twenty, and what the server needs.
